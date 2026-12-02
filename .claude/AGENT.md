@@ -35,7 +35,6 @@ FastAPI :8741 ── Django/admin :8742 (local)
         ├── Vault :8200 ↔ Consul :8500
         ├── Redis :6379 (Celery broker/results/cache/pub-sub)
         ├── Kafka :9092 (+ Zookeeper :2181 in the legacy stack)
-        ├── Temporal :7233 (workflow history/retries; UI if published)
         ├── PostgreSQL :5432
         └── vxalerts/notifications :8014
 

@@ -227,3 +227,7 @@ type definitions. Mirrors the Go and Python SDKs at the wire layer.
   primarily. A separate browser bundle ships at v1.0 if demand arises.
 - Live `WebSocket` log streaming (planned in BIG_PLAN M2) is stubbed in
   v0.1 — `client.services.logs(unit)` returns the last 50 lines today.
+## [2026.11.28]
+
+- Rebuilt `@vxcloud/sdk` for the 2026.11.28 CalVer release.
+

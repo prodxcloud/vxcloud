@@ -234,3 +234,7 @@ taxonomy. Two flavors:
 - `nodes.list/default`.
 - Errors: `VxAuthError`, `VxValidationError`, `VxNotFoundError`,
   `VxRateLimitError`, `VxServerError`, `VxNetworkError`.
+## [2026.11.28]
+
+- Rebuilt `vxsdk` for the 2026.11.28 CalVer release.
+

@@ -607,3 +607,7 @@ rebuilding the request layer.
   - `cloud` — `S3/IAM/VM/Network/Database/Kubernetes/Serverless`
   - `nodes` — `List/Default/SetDefault`
 - `vxsdktest` — stub HTTP server for downstream tests.
+## [2026.11.28]
+
+- Rebuilt the SDK surface in lock-step with the vxnode 2026.11.28 release.
+

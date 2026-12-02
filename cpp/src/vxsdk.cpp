@@ -12,7 +12,7 @@
 
 namespace vx {
 
-static const char* kVersion = "2026.11.8";
+static const char* kVersion = "2026.11.28";
 
 // ── VxError ───────────────────────────────────────────────────────────────
 

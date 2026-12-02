@@ -91,3 +91,7 @@ stay aligned with the vxnode fleet release tags (e.g. `v2026.6.10-1`); the
 - Re-exports `Client`, `VxCloud`, `vxcloud`, all `Vx*` errors, all resource
   classes, and the module-level `load_from_vxcli` helper.
 - Optional `async` extra re-exports `vxsdk_async` as `vxcloud_async`.
+## [2026.11.28]
+
+- Rebuilt `vxcloud` and pinned its `vxsdk` dependency to 2026.11.28.
+
