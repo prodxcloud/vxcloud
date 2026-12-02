@@ -6,7 +6,7 @@
 [![Downloads](https://static.pepy.tech/badge/vxcloud/month)](https://pepy.tech/project/vxcloud)
 [![Wheel](https://img.shields.io/pypi/wheel/vxcloud.svg)](https://pypi.org/project/vxcloud/#files)
 
-Current release: `2026.11.28` (pins `vxsdk==2026.11.28`).
+Current release: `2026.12.2` (pins `vxsdk==2026.12.2`).
 
 **Provision infrastructure, deploy applications, and manage running services on the [vxcloud](https://vxcloud.io) platform — straight from Python.**
 
@@ -19,7 +19,7 @@ Current release: `2026.11.28` (pins `vxsdk==2026.11.28`).
 ## Installation
 
 ```bash
-pip install vxcloud==2026.11.28 # sync client — stdlib only, zero dependencies
+pip install vxcloud==2026.12.2 # sync client — stdlib only, zero dependencies
 pip install vxcloud[async]     # adds httpx for the async client
 ```
 

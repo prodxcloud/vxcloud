@@ -17,6 +17,11 @@ Pre-1.0 releases may break public API in any minor bump.
 
 No changes yet.
 
+## [2026.12.2]
+
+- Version-alignment release for the 2026-12-02 package set.
+- Keeps the TypeScript SDK metadata aligned with the Go and Python releases.
+
 ## [2026.10.28]
 
 ### Added

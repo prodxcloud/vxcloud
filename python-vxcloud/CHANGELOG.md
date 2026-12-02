@@ -1,3 +1,8 @@
+## [2026.12.2]
+
+- Re-pinned to `vxsdk==2026.12.2` (base + `[async]` extra).
+- Version-alignment release for the 2026-12-02 package set.
+
 ## [2026.11.8]
 
 - Re-pinned to `vxsdk==2026.11.8` (base + `[async]` extra).

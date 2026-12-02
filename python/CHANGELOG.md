@@ -18,6 +18,11 @@ release tags (e.g. `v2026.6.10-1`). The 0.1.x preview line predates this switch.
 
 No changes yet.
 
+## [2026.12.2]
+
+- Version-alignment release for the 2026-12-02 package set.
+- Keeps the sync/async Python surface aligned with the Go and TypeScript SDKs.
+
 ## [2026.11.8]
 
 - Version-alignment release for the 2026-11-08 vxnode fleet image.

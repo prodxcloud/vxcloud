@@ -1,3 +1,8 @@
+## [2026.12.2]
+
+- Aligned Go, Python, TypeScript, Java and C++ SDK metadata with the npm/PyPI
+  2026.12.2 release; Go tag: `v0.20261202.0`.
+
 ## [2026.11.8]
 
 - Version-alignment release for the 2026-11-08 vxnode fleet image.
