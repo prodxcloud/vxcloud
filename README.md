@@ -244,6 +244,40 @@ a send. `@nodes <hostname>` targets another node owned by the current
 workspace, while the selected node remains the default. The result should
 include provider/model, node, job/audit ID and delivery or workflow status.
 
+### AI agents and the SalesShift GTM stack
+
+VxCloud is not only an infrastructure API. Every tenant node runs the
+policy-governed **VxComputer** runtime: it plans an objective, requests approval
+for consequential actions, executes the approved tools on the selected (or
+explicitly addressed) node, and returns a traceable result. The same runtime is
+available from the browser chat, messaging, `vxcli`, and each SDK, so a command
+can move from a read-only investigation to an audited deployment without
+changing clients. `@nodes <hostname>` is the multi-node escape hatch when the
+work must run on a remote node while the conversation stays where it started.
+
+The built-in specialists share that runtime and its workspace policy:
+
+| Agent | Purpose |
+|---|---|
+| **Cloud Agent** | Provision and operate cloud resources, nodes, billing-aware infrastructure and health checks. |
+| **DevOps & Cloud** | Plan and, after approval, deploy services, Docker images, CI/CD pipelines and rollbacks on a node. |
+| **Networking** | Inspect DNS, ports, routes, latency, bandwidth and node connectivity using node-local diagnostics. |
+| **SEO** | Research and improve technical/on-page SEO, content structure and measurable search recommendations. |
+| **Web Scraper** | Browse permitted sites, extract structured facts and return source-linked summaries or tables. |
+| **Sales Agent** | Enrich companies and contacts, find decision makers, draft personalized outreach and manage approval-gated sends. |
+| **Customer Support** | Answer workspace, billing, node and product questions from tenant-scoped docs and status data, with human handoff when confidence is low. |
+| **VxComputer** | The default node-local general agent for diagnostics, scripts, files, research and approved actions. |
+
+SalesShift turns those capabilities into a GTM workflow: enrichment saves
+discovered companies, emails and phones to the leads table; signals become
+opportunities; the sales agent can draft proposals and campaigns; tasks,
+calendar events, messaging and delivery notifications keep the work
+trackable. Search, enrichment and drafting are read-only by default. Sending
+an email, creating a campaign, changing CRM data or deploying software emits an
+approval request unless the tenant explicitly enables an appropriate
+auto-action policy. Every action carries the workspace, node, provider/model,
+job and audit identifiers so the UI, CLI and SDK report the same state.
+
 After purchasing a node, the required readiness sequence is: activate billing,
 register the node, **Sync With Workspace**, verify `/api/v2/health` and
 `/api/v2/version`, then test the developer-key exchange. A running container
