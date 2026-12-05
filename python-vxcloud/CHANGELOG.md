@@ -100,3 +100,7 @@ stay aligned with the vxnode fleet release tags (e.g. `v2026.6.10-1`); the
 
 - Rebuilt `vxcloud` and pinned its `vxsdk` dependency to 2026.11.28.
 
+## [2026.12.5]
+
+- Re-pinned the brand alias to `vxsdk==2026.12.5`.
+

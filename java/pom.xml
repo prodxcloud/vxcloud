@@ -6,7 +6,7 @@
 
     <groupId>io.vxcloud</groupId>
     <artifactId>vxsdk</artifactId>
-    <version>2026.12.2</version>
+    <version>2026.12.5</version>
     <packaging>jar</packaging>
 
     <name>vxsdk-java</name>

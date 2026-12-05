@@ -32,7 +32,7 @@ One wire contract, five first-class SDKs — no vendor lock-in, full multi-cloud
 > `vxcloud` (PyPI) is a brand alias that re-exports `vxsdk` — `import vxcloud` ≡ `import vxsdk`.
 > Source: [github.com/prodxcloud/vxcloud](https://github.com/prodxcloud/vxcloud) · Docs: [vxcloud.io/docs/sdks](https://vxcloud.io/docs/sdks)
 >
-> **Current release: `2026.12.2`.** Go resolves it as `v0.20261202.0` — see
+> **Current release: `2026.12.5`.** Go resolves it as `v0.20261205.0` — see
 > [Install](#install) for why the Go tag looks different. API may still change
 > before v1.0.
 
@@ -43,22 +43,22 @@ One wire contract, five first-class SDKs — no vendor lock-in, full multi-cloud
 **TypeScript / Node** (≥ 18)
 ```bash
 npm install @vxcloud/sdk
-npm install @vxcloud/sdk@2026.12.2   # pin the current release
+npm install @vxcloud/sdk@2026.12.5   # pin the current release
 # pnpm add @vxcloud/sdk   |   yarn add @vxcloud/sdk
 ```
 
 **Python** (≥ 3.9)
 ```bash
-pip install vxsdk==2026.12.2 # sync client, stdlib-only
+pip install vxsdk==2026.12.5 # sync client, stdlib-only
 pip install "vxsdk[async]"   # + async client (httpx)
-# pip install vxcloud==2026.12.2  # identical, brand-name alias
+# pip install vxcloud==2026.12.5  # identical, brand-name alias
 ```
 
 **Go** (≥ 1.22)
 ```bash
 go get github.com/prodxcloud/vxcloud@latest
 # or pin the exact release:
-  go get github.com/prodxcloud/vxcloud@v0.20261202.0
+  go get github.com/prodxcloud/vxcloud@v0.20261205.0
 ```
 
 > **Why the Go tag reads `v0.20261202.0` and not `2026.12.2`** — they are the

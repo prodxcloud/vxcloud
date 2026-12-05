@@ -236,3 +236,7 @@ type definitions. Mirrors the Go and Python SDKs at the wire layer.
 
 - Rebuilt `@vxcloud/sdk` for the 2026.11.28 CalVer release.
 
+## [2026.12.5]
+
+- Rebuilt `@vxcloud/sdk` for the 2026.12.5 CalVer release.
+

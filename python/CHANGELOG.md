@@ -243,3 +243,7 @@ taxonomy. Two flavors:
 
 - Rebuilt `vxsdk` for the 2026.11.28 CalVer release.
 
+## [2026.12.5]
+
+- Rebuilt `vxsdk` for the 2026.12.5 CalVer release.
+

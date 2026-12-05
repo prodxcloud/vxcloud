@@ -616,3 +616,8 @@ rebuilding the request layer.
 
 - Rebuilt the SDK surface in lock-step with the vxnode 2026.11.28 release.
 
+## [2026.12.5]
+
+- Synchronized Go, Python, TypeScript, C++, and Java SDK metadata for the
+  2026.12.5 CalVer release; the Go tag is `v0.20261205.0`.
+
