@@ -1,6 +1,6 @@
 {
   "name": "vxcloud",
-  "version": "2026.12.5",
+  "version": "2026.12.7",
   "description": "Brand-name npm alias for the VxCloud TypeScript SDK.",
   "license": "Apache-2.0",
   "author": "Joel O. Wembo <joelwembo@outlook.com>",
@@ -24,7 +24,7 @@
   },
   "files": ["index.js", "index.cjs", "index.d.ts", "README.md", "LICENSE"],
   "engines": { "node": ">=18" },
-  "dependencies": { "@vxcloud/sdk": "2026.12.5" },
+  "dependencies": { "@vxcloud/sdk": "2026.12.7" },
   "publishConfig": {
     "access": "public",
     "registry": "https://registry.npmjs.org/"

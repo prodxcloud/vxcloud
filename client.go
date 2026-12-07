@@ -36,7 +36,7 @@ import (
 )
 
 // Version is the SDK version string. Bumped manually on tag.
-const Version = "2026.12.5"
+const Version = "2026.12.7"
 
 const (
 	defaultVxCloudURL = "https://api.vxcloud.io"

@@ -18,6 +18,10 @@ release tags (e.g. `v2026.6.10-1`). The 0.1.x preview line predates this switch.
 
 No changes yet.
 
+## [2026.12.7]
+
+- Rebuilt `vxsdk` for the 2026.12.7 CalVer release.
+
 ## [2026.12.2]
 
 - Version-alignment release for the 2026-12-02 package set.

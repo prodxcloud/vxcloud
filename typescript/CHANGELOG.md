@@ -17,6 +17,10 @@ Pre-1.0 releases may break public API in any minor bump.
 
 No changes yet.
 
+## [2026.12.7]
+
+- Rebuilt `@vxcloud/sdk` for the 2026.12.7 CalVer release.
+
 ## [2026.12.2]
 
 - Version-alignment release for the 2026-12-02 package set.

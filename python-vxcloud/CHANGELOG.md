@@ -1,3 +1,7 @@
+## [2026.12.7]
+
+- Re-pinned the brand alias to `vxsdk==2026.12.7`.
+
 ## [2026.12.2]
 
 - Re-pinned to `vxsdk==2026.12.2` (base + `[async]` extra).

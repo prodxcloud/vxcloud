@@ -3,7 +3,7 @@
 `vxcloud` is the unscoped brand-name alias for [`@vxcloud/sdk`](https://www.npmjs.com/package/@vxcloud/sdk). It re-exports the same typed ESM/CommonJS surface and pins the matching SDK release.
 
 ```bash
-npm install vxcloud@2026.12.5
+npm install vxcloud@2026.12.7
 ```
 
 ```ts

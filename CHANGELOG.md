@@ -1,3 +1,8 @@
+## [2026.12.7]
+
+- Aligned the Go, C++, Java, Python and TypeScript SDK metadata for the
+  2026.12.7 release; Go tag: `v0.20261207.0`.
+
 ## [2026.12.2]
 
 - Aligned Go, Python, TypeScript, Java and C++ SDK metadata with the npm/PyPI
