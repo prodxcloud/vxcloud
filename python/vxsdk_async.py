@@ -1216,9 +1216,11 @@ class _AsyncSalesShift(_AsyncResource):
     # ── email ──
 
     async def send_email(self, to_email: str, subject: str, body_html: str, *,
-                         first_name: str = "", last_name: str = "") -> dict[str, Any]:
+                         first_name: str = "", last_name: str = "",
+                         sender_account_id: str = "") -> dict[str, Any]:
         """Send one tracked email. Merge tags like ``{{first_name}}`` resolve
-        against the contact record; suppressed recipients are rejected.
+        against the contact record; suppressed recipients are rejected. Pass
+        ``sender_account_id`` to use a specific connected mailbox.
 
         ``to_email`` must be a **Contact** address. Passing a pool lead here is
         the single most expensive mistake this SDK can make — leads carry no
@@ -1240,6 +1242,8 @@ class _AsyncSalesShift(_AsyncResource):
             payload["first_name"] = first_name
         if last_name:
             payload["last_name"] = last_name
+        if sender_account_id:
+            payload["sender_account_id"] = sender_account_id
         return await self.client._json(
             "POST", self.client.vxcloud_url + "/api/v1/salesshift/email/send",
             op="salesshift.send_email", json_body=payload,
